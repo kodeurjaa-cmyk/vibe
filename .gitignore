@@ -7,3 +7,5 @@ backend/*.db
 venv/
 .pytest_cache/
 .DS_Store
+.vercel
+.env*.local
